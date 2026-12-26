@@ -1,43 +1,26 @@
 # Hi there, I'm Souhardya Sarkar
 
-\<div align="center">
-&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=650&lines=Data+Analyst+%7C+Business+Analytics;Problem+Solver+%7C+Insight+Driven;Turning+Data+into+Actionable+Insights;Exploring+Business+Problems+Through+Data](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=20\&pause=1000\&color=2E9EF7\&center=true\&vCenter=true\&width=650\&lines=Data+Analyst+%7C+Business+Analytics;Problem+Solver+%7C+Insight+Driven;Turning+Data+into+Actionable+Insights;Exploring+Business+Problems+Through+Data)" alt="Typing SVG" />
-\</div>
+<div align="center"> <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=650&lines=Data+Analyst+%7C+Business+Analytics;Problem+Solver+%7C+Insight+Driven;Turning+Data+into+Actionable+Insights;Exploring+Business+Problems+Through+Data" alt="Typing SVG" /> </div>
 
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/souhardya-sarkar/](https://www.linkedin.com/in/souhardya-sarkar/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/Souhardya-Sarkar1999](https://github.com/Souhardya-Sarkar1999)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p align="center"> <a href="https://www.linkedin.com/in/souhardya-sarkar-/"> <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /> </a> <a href="https://github.com/Souhardya-Sarkar1999"> <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" /> </a> </p>
 
 ---
 
 ## About Me
 
-I'm a problem solver who enjoys using data to understand real-world challenges, identify patterns and develop practical solutions.
+I'm a data analytics enthusiast who enjoys solving real-world business problems by identifying patterns, translating data into insights and developing practical, data-driven solutions.
 
-With an academic background in Biotechnology and Data Science & Business Analytics, I explore business problems across healthcare, e-commerce, customer behaviour and operations.
+With an academic background in Biotechnology and Data Science & Business Analytics, I work across healthcare, e-commerce, customer behaviour and operations analytics.
 
-I believe data analysis is not just about finding numbers. It's about asking the right questions, understanding the problem and creating value through data-driven decisions.
+I believe data analysis is more than finding numbers. It is about asking the right questions, understanding business needs and turning evidence into actionable decisions.
 
 **Areas of Interest:** Healthcare Analytics | E-commerce Analytics | Product Analytics | Market Research
 
 ---
 
-## Data & Business Impact
-
-\<div align="center">   \<img src="[https://img.shields.io/badge/Healthcare_Records_Analysed-110%2C527-176B87?style=for-the-badge](https://img.shields.io/badge/Healthcare_Records_Analysed-110%2C527-176B87?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Hospital_No--Show_Rate-20.22%25-176B87?style=for-the-badge](https://img.shields.io/badge/Hospital_No--Show_Rate-20.22%25-176B87?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/E--commerce_Events-9%2C381-176B87?style=for-the-badge](https://img.shields.io/badge/E--commerce_Events-9%2C381-176B87?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Revenue_Analysed-%2476%2C191.82-176B87?style=for-the-badge](https://img.shields.io/badge/Revenue_Analysed-%2476%2C191.82-176B87?style=for-the-badge)" /> \</div>
-
-\<p align="center">   \<sub>Metrics from individual portfolio projects.\</sub> \</p>
-
----
-
 ## What I Do
 
-| Focus Area            | Business Problems                                            |
+| **Focus Area**        | **Business Problems**                                        |
 | --------------------- | ------------------------------------------------------------ |
 | Healthcare Analytics  | Patient no-shows, appointment patterns and risk segmentation |
 | E-commerce Analytics  | Customer behaviour, sales funnels and revenue performance    |
@@ -51,21 +34,21 @@ I believe data analysis is not just about finding numbers. It's about asking the
 
 ### Data Analysis & Programming
 
-\<p>   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=postgresql\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" /> \</p>
+<p> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" /> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" /> </p>
 
 ### Business Intelligence & Visualization
 
-\<p>   \<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge\&logo=tableau\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge\&logo=python\&logoColor=white)" /> \</p>
+<p>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white" alt="Seaborn" />
+</p>
 
 ### Databases & Machine Learning
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge\&logo=googlebigquery\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge\&logo=tensorflow\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge\&logo=apachespark\&logoColor=white)" />
-\</p>
+<p> <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" /> <img src="https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white" /> <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud Platform" /> <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Amazon Web Services" /> <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" /> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" /> <img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" /> </p>
 
 ---
 
@@ -143,7 +126,7 @@ Performed exploratory analysis of COVID-19 clinical trial data to examine trial 
 
 ## Education
 
-| Qualification                            | Institution               |
+| **Qualification**                        | **Institution**           |
 | ---------------------------------------- | ------------------------- |
 | PGDM – Data Science & Business Analytics | ISBR Business School      |
 | MSc – Biotechnology                      | Techno India University   |
@@ -174,14 +157,9 @@ Performed exploratory analysis of COVID-19 clinical trial data to examine trial 
 
 ## GitHub Analytics
 
-\<div align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Souhardya-Sarkar1999&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Souhardya-Sarkar1999\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Souhardya-Sarkar1999&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Souhardya-Sarkar1999\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</div>
+<div align="center"> <img height="165" src="https://github-readme-stats.vercel.app/api?username=Souhardya-Sarkar1999&show_icons=true&theme=tokyonight&hide_border=true" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Souhardya-Sarkar1999&layout=compact&theme=tokyonight&hide_border=true" /> </div>
 
-\<div align="center">
-&#x20; \<img width="75%" src="[https://streak-stats.demolab.com?user=Souhardya-Sarkar1999&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Souhardya-Sarkar1999\&theme=tokyonight\&hide_border=true)" />
-\</div>
+<div align="center"> <img width="75%" src="https://streak-stats.demolab.com/?user=Souhardya-Sarkar1999&theme=tokyonight&hide_border=true" /> </div>
 
 ---
 
@@ -191,16 +169,6 @@ I'm open to opportunities in **Data Analytics, Business Analytics and Business I
 
 **Preferred Locations:** Bengaluru | Kolkata | Remote
 
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/souhardya-sarkar/](https://www.linkedin.com/in/souhardya-sarkar/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/Souhardya-Sarkar1999](https://github.com/Souhardya-Sarkar1999)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p align="center"> <a href="https://www.linkedin.com/in/souhardya-sarkar-/"> <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /> </a> <a href="https://github.com/Souhardya-Sarkar1999"> <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" /> </a> </p>
 
-\<div align="center">
-&#x20; \<i>Understanding the problem is the first step. Using data to solve it is the goal.\</i>
-\</div>
-
+<div align="center"> <i>Understanding the problem is the first step. Using data to solve it is the goal.</i> </div>
